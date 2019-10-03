@@ -1,6 +1,6 @@
 # Cahier des charges
 
-(Description du projet)[description]
+[Description du projet](description)
 
 ## Objectifs principaux
 * Créations d'un compte utilisateur
