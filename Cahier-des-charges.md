@@ -9,6 +9,6 @@
 * Lecture de vidéos
 * Upload de vidéos
 
-# Objectifs secondaires
-* (Dis)Likes et commentaires
+## Objectifs secondaires
 * Champ de recherche
+* (Dis)Likes et commentaires
