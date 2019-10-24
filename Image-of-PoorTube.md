@@ -1,1 +1,1 @@
-![logo](poortube.png)
+![logo](img/poortube.png)
