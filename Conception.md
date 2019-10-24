@@ -7,3 +7,7 @@
 
 ## Schéma d'interactions
 ![schema-interaction](img/schema-interaction.png)
+
+## Maquettes
+![maquette-1](img/maquette-1.png)
+![maquette-2](img/maquette-2.png)
