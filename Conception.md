@@ -1,4 +1,7 @@
 # Conception
+## Planification
+Nous utiliserons les 'issues' et 'milestones' de GitHub comme planification.
+
 ## Schéma conceptuel de données
 ![schema-conceptuel-donnees](img/schema-conceptuel-donnees.png)
 
