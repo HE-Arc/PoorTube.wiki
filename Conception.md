@@ -1,6 +1,9 @@
 # Conception
 ## Schéma conceptuel de données
-![schema-conceptuel-donnees](schema-conceptuel-donnees.png)
+![schema-conceptuel-donnees](img/schema-conceptuel-donnees.png)
 
 ## Schéma physique de données
-![schema-physique-donnees](schema-physique-donnees.png)
+![schema-physique-donnees](img/schema-physique-donnees.png)
+
+## Schéma d'interactions
+![schema-interaction](img/schema-interaction.png)
