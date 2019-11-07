@@ -1,6 +1,6 @@
 # Conception
 ## Planification
-Nous utiliserons les 'issues' et 'milestones' de GitHub comme planification.
+Nous utiliserons les 'issues' et 'milestones' de GitHub comme planification. Nous nous servirons du template 'automated kanban' dans l'onglet projet pour se repérer dans l'avancement du projet.
 
 ## Schéma conceptuel de données
 ![schema-conceptuel-donnees](img/schema-conceptuel-donnees.png)
